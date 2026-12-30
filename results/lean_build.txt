@@ -1,0 +1,78 @@
+⚠ [18250/18254] Replayed RashbaZeemanWire.Core
+warning: RashbaZeemanWire/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran RashbaZeemanWire.Core:irArts
+warning: RashbaZeemanWire/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18254 jobs).
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "05a86b136f96b9ede4d15abcc46f2dbe45120b8d7e19b8518ba441448f09e260",
+  "lines": 59,
+  "theorems": [
+    "RashbaZeemanWire.sos_energy_identity",
+    "RashbaZeemanWire.sos_potential_match",
+    "RashbaZeemanWire.rotation_sandwich",
+    "RashbaZeemanWire.pi_sq_lt_ten",
+    "RashbaZeemanWire.critical_upper_lt_four_thirds",
+    "RashbaZeemanWire.trial_gram_negative",
+    "RashbaZeemanWire.v3_nonmonotone",
+    "RashbaZeemanWire.v3_nonmonotone_unconditional"
+  ],
+  "modules": [
+    "RashbaZeemanWire"
+  ],
+  "axioms": {
+    "RashbaZeemanWire.sos_energy_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaZeemanWire.sos_potential_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaZeemanWire.rotation_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaZeemanWire.pi_sq_lt_ten": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaZeemanWire.critical_upper_lt_four_thirds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaZeemanWire.trial_gram_negative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaZeemanWire.v3_nonmonotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaZeemanWire.v3_nonmonotone_unconditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
+'RashbaZeemanWire.sos_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaZeemanWire.sos_potential_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaZeemanWire.rotation_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaZeemanWire.pi_sq_lt_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaZeemanWire.critical_upper_lt_four_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaZeemanWire.trial_gram_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaZeemanWire.v3_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaZeemanWire.v3_nonmonotone_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker RashbaZeemanWire.Core: PASS (exit 0)
+c8f70f58cdc739e2fcedb706eae20e34f1d0c4caca116adf801f0a5855d21de2  RashbaZeemanWire/Core.lean
+05a86b136f96b9ede4d15abcc46f2dbe45120b8d7e19b8518ba441448f09e260  Challenge.lean

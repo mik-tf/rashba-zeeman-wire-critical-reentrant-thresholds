@@ -1,0 +1,33 @@
+{
+  "title": "Parity-resolved critical weak-coupling laws and analytic reentrant threshold nonmonotonicity at Zeeman half-splitting 1/2 in the 1D Rashba-Zeeman Pöschl-Teller wire",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/rashba-zeeman-wire-critical-reentrant-thresholds",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We analyze discrete bound-state thresholds of the one-dimensional Rashba-Zeeman spin-orbit Hamiltonian H(v, alpha_R, Delta_Z) = (-d_x^2 - v sech^2 x) I_2 - i alpha_R sigma_y d_x + Delta_Z sigma_z on H^2(R; C^2) for alpha_R &gt;= 0, Delta_Z &gt; 0, and v &gt; 0. Reflection-spinor parity P = sigma_z R_x commutes with H and splits the Birman-Schwinger operator K(eps) into P = +1 and P = -1 sectors, proving v_1 = 0 everywhere, v_2 &gt; 0 for alpha_R^2 &lt; 2 Delta_Z, critical threshold collapse v_2 = 0 for all alpha_R^2 &gt;= 2 Delta_Z, and v_3 &gt; 0 everywhere. At quartic criticality alpha_R^2 = 2 Delta_Z (c = 1/(2 Delta_Z)), exactly two parity-separated channels diverge, giving weak-coupling binding laws eps_1(v) ~ (v N_0 / (2 sqrt(2) c^{1/4}))^{4/3} in P = -1 and eps_2(v) ~ (v N_1 / (2 sqrt(2) c^{3/4}))^4 in P = +1 with spinor squared norms N_0 = 2 and N_1 = pi^2/6 + 2(alpha_R / (2 Delta_Z))^2. At Delta_Z = 1/2, a sum-of-squares factorization, compactly supported three-trial construction, Volterra Cauchy bound, and orthogonal rotation conjugacy give exact v_3(0) = 2, certified brackets 2/5 &lt;= v_3(1) &lt;= 8/(16 - pi^2) &lt; 4/3, and 2b/c_0 &lt;= v_3(a) &lt;= 2c_0/b for a &gt; 1 (b = (a - 1/a)/2, c_0 = (a + 1/a)/2), proving 8/5 &lt;= v_3(3) &lt;= 5/2, lim_{a -&gt; inf} v_3(a) = 2, and unconditional nonmonotonicity of v_3 without numerical sign oracles. Core algebraic and bracket steps are formalized in Lean 4 with zero sorry and standard axioms only.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "rashba spin-orbit coupling",
+    "zeeman field",
+    "birman-schwinger principle",
+    "quartic dispersion",
+    "weak-coupling asymptotics",
+    "bound-state threshold",
+    "nonmonotonicity",
+    "lean 4"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Parity-resolved critical weak-coupling laws and analytic reentrant threshold nonmonotonicity at Zeeman half-splitting 1/2 in the 1D Rashba-Zeeman Pöschl-Teller wire"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/rashba-zeeman-wire-critical-reentrant-thresholds"
+license: CC-BY-4.0
+keywords:
+  - rashba spin-orbit coupling
+  - zeeman field
+  - birman-schwinger principle
+  - quartic dispersion
+  - weak-coupling asymptotics
+  - bound-state threshold
+  - nonmonotonicity
+  - lean 4

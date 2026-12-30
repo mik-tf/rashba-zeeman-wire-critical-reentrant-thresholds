@@ -1,0 +1,20 @@
+Adversarial Boundary-Hypothesis Scan
+Paper: Parity-resolved critical weak-coupling laws and analytic reentrant threshold nonmonotonicity at Zeeman half-splitting 1/2 in the 1D Rashba-Zeeman Pöschl-Teller wire
+Date: 2026-12-30
+Status: PASS
+
+1. Theorem 1.1 (Parity Decomposition & Critical Threshold Collapse):
+   - Verified sigma_z H_0(-k) sigma_z = H_0(k), sampled E_-(k) >= E_edge, and gap E_+(k) - E_-(k) >= 2*Delta_Z
+     across Delta_Z in [1e-4, 10] and subcritical/critical/supercritical alpha_R on k in [-10, 10].
+   - Verified two-sided crossing monotonicity for both Poschl-Teller threshold roots (v_upper = 2*Delta_Z + sqrt(2*Delta_Z), v_lower = 2)
+     and regime selection confirming v_2(0, Delta_Z) = min(v_lower, v_upper) > 0 (v_upper for Delta_Z < 1/2, tie at 1/2, v_lower for Delta_Z > 1/2).
+   - Analytic domain requirement: Delta_Z > 0 ensures a strictly positive 2*Delta_Z band gap.
+
+2. Theorem 1.2 (Quartic-Criticality Weak-Coupling Binding Laws):
+   - Verified c = 1/(2*Delta_Z) > 0 and numerical L^2 norms ||g_0||^2 = 2 and ||g_1||^2 = pi^2/6 + 1/Delta_Z
+     by composite quadrature on [-20, 20] across Delta_Z in [0.1, 4.0].
+   - Verified P g_0 = -g_0 and P g_1 = +g_1 pointwise on symmetric x-grid [-20, 20].
+
+3. Theorem 1.3 (Unconditional Analytic Proof of Reentrant v_3 Nonmonotonicity at Delta_Z = 1/2):
+   - Verified strict bracket ordering 2/5 < 8/(16 - pi^2) < 4/3 < 8/5 < 5/2 and a = 3 brackets [8/5, 5/2].
+   - Verified c_0^2 - b^2 = 1, c_0 + b = a, and 0 < 2*b/c_0 < 2 < 2*c_0/b across a in [1.01, 100].

@@ -1,0 +1,20 @@
+=== 1. Symbolic Parity, Dispersion, and Quartic Criticality ===
+PASS: [P, H_0] = 0 symbolically (sigma_z H_0(-k) sigma_z = H_0(k))
+PASS: Critical dispersion E_-(k)+Delta_Z = (1/(2*Delta_Z))*k^4 + (-1/(2*Delta_Z**2))*k^6 + O(k^8)
+PASS: chi_-(0) = (0, 1)^T and chi_-'(0) = (i*alpha_R/(2*Delta_Z), 0)^T
+PASS: ||g_0||^2 = 2, ||g_1||^2 = pi**2/6 + alpha_R**2/(2*Delta_Z**2)
+PASS: int (1+t^4)^{-1} dt = int t^2 (1+t^4)^{-1} dt = pi/sqrt(2)
+
+=== 2. Symbolic Sum-of-Squares & Rotation Conjugacy Identities (Delta_Z = 1/2) ===
+PASS: Exact SOS identity and potential offset match c_0^2 = 1/2 - E_edge, b^2 = -1/2 - E_edge
+PASS: -S^{-1} B S = [[0, -sqrt(b*c0)], [sqrt(b*c0), 0]] is skew-symmetric
+
+=== 3. Exact 50-Digit Analytic Integrals for Trial Space & Volterra Bound ===
+  <psi_3, psi_1>_W = -1.8757e-50 (exact 0)
+  <psi_3, psi_2>_W = 0.0 (exact 0)
+  E(psi_3)         = 1.3333333333333333333333333333333333 (exact 4/3)
+  M(psi_3)         = 1.0217325998184402301942515000206415 (exact 2/3 + 2*(1 - pi^2/12))
+  v_3(1) upper     = 1.3049728799592612675972964736858391 (< 4/3 = 1.33333333333333)
+  Volterra int     = 2.5 (exact 5/2 => v_3(1) >= 2/5 = 0.4)
+  At a=3, Delta_Z=1/2: b = 4/3, c0 = 5/3 => v_3(3) in [8/5, 5/2] = [1.600000, 2.500000]
+ALL ANALYTIC VERIFICATIONS PASSED
