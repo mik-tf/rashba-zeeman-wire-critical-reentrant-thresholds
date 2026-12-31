@@ -2,7 +2,7 @@
 title: "Parity-resolved critical weak-coupling laws and analytic reentrant threshold nonmonotonicity at Zeeman half-splitting 1/2 in the 1D Rashba-Zeeman Pöschl-Teller wire"
 author: "Michaël Perreault"
 description: "Parity-resolved Birman-Schwinger weak-coupling binding laws (v^{4/3} in P = -1 and v^4 in P = +1) at quartic criticality and an unconditional analytic proof of reentrant third-state threshold nonmonotonicity for the 1D Rashba-Zeeman spin-orbit wire, with Lean 4 kernel certificates."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -36,7 +36,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q10, 81Q37, 34L15, 47A75.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822613](https://doi.org/10.5281/zenodo.25822613). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -395,7 +395,7 @@ Two scope boundaries apply to these results. First, the analytic nonmonotonicity
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/rashba-zeeman-wire-critical-reentrant-thresholds; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/rashba-zeeman-wire-critical-reentrant-thresholds (DOI: 10.5281/zenodo.25822613).
 
 The repository holds the Lean 4 formalization under `lean/` (`Core.lean`, `Challenge.lean`, `AxiomsCheck.lean`, covering the eight formalized theorems verified via `lake build`, `leanchecker`, and `#print axioms`), pure-Python checks under `code/` (`verify_analytic.py`, `verify_spectral_sweep.py`, `boundary_scan.py`), figure scripts in `figures/` and `intro/figures/`, and recorded logs in `results/`. Run `python3 -I code/verify_analytic.py` and `python3 -I code/verify_spectral_sweep.py` with `numpy`, `sympy`, `mpmath`, and `matplotlib`.
 

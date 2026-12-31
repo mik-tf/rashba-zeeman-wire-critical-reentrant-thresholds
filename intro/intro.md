@@ -2,7 +2,7 @@
 title: "Why Does Spin-Orbit Coupling Collapse One Threshold and Reverse Another in a 1D Rashba-Zeeman Pöschl-Teller Wire?"
 author: "Michaël Perreault"
 description: "A plain-English companion to the parity-resolved critical weak-coupling binding laws and unconditional reentrant third-state threshold nonmonotonicity in the 1D Rashba-Zeeman spin-orbit wire."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Rashba spin-orbit wire, Zeeman field, bound-state threshold, quartic dispersion, nonmonotonicity, Lean 4.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822613](https://doi.org/10.5281/zenodo.25822613). Preprint. CC BY 4.0.*
 
 # From parabolic wells to quartic spin-orbit bands {#sec.intro}
 

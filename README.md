@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822613.svg)](https://doi.org/10.5281/zenodo.25822613)
 
 Analytic Birman-Schwinger, variational, and Lean 4 formalization package for the one-dimensional Rashba-Zeeman spin-orbit Pöschl-Teller Hamiltonian $H(v, \alpha_R, \Delta_Z) = (-\partial_x^2 - v\,\mathrm{sech}^2 x)I_2 - i\alpha_R \sigma_y \partial_x + \Delta_Z \sigma_z$ on $H^2(\mathbb{R}; \mathbb{C}^2)$ ($\alpha_R \ge 0$, $\Delta_Z > 0$, $v > 0$).
 
